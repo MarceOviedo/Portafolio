@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Portafolio para Programadores",
+  "description": "Una aplicación que te ayuda a crear un portafolio de programador entry-level respondiendo 5 sencillas preguntas, utilizando la API de Gemini para mejorar el contenido.",
+  "requestFramePermissions": []
+}
